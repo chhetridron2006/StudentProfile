@@ -71,6 +71,72 @@
             android:textStyle="bold"
             android:layout_marginBottom="6dp" />
 
+        <EditText
+            android:id="@+id/etStudentId"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter your student ID"
+            android:inputType="text"
+            android:padding="14dp"
+            android:backgroundTint="#2563EB"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Programme"
+            android:textColor="#374151"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="6dp" />
+
+        <EditText
+            android:id="@+id/etProgramme"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter your programme"
+            android:inputType="text"
+            android:padding="14dp"
+            android:backgroundTint="#2563EB"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Department"
+            android:textColor="#374151"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="6dp" />
+
+        <EditText
+            android:id="@+id/etDepartment"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter your department"
+            android:inputType="text"
+            android:padding="14dp"
+            android:backgroundTint="#2563EB"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Semester"
+            android:textColor="#374151"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="6dp" />
+
+        <EditText
+            android:id="@+id/etSemester"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter your semester"
+            android:inputType="number"
+            android:padding="14dp"
+            android:backgroundTint="#2563EB"
+            android:layout_marginBottom="16dp" />
 
 
     </LinearLayout>
